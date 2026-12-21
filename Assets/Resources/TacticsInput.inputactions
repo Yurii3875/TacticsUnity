@@ -1,0 +1,74 @@
+{
+  "name": "TacticsInput",
+  "maps": [
+    {
+      "name": "Gameplay",
+      "id": "19c8d930-6b73-4a65-9a07-d01771b9fb55",
+      "actions": [
+        {
+          "name": "Cancel",
+          "type": "Button",
+          "id": "bfae2799-9029-4108-81c4-78196256cdc3",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Confirm",
+          "type": "Button",
+          "id": "b07b723d-4444-4a1c-8eb4-d140b619c0a9",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Select",
+          "type": "PassThrough",
+          "id": "e209eed0-7588-4081-85e7-7684b9cac01e",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "29fc1cab-b0de-40fa-85f5-0adc2016e4f1",
+          "path": "<Keyboard>/escape",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Cancel",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "735b59c3-8156-48e9-aee0-b523059d31f2",
+          "path": "<Keyboard>/space",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Confirm",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "17de4b0a-a568-4258-8adb-03d7a250846c",
+          "path": "<Mouse>/leftButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Select",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}
